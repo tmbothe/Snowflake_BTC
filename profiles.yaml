@@ -1,0 +1,37 @@
+BTC:
+  outputs:
+    dev:
+      account: DFKVGAR-EPC31986
+      database: AIRBNB
+      password: Crofton@220925
+      role: ACCOUNTADMIN
+      schema: PUBLIC
+      threads: 1
+      type: snowflake
+      user: mbothe7
+      warehouse: LARGE_WH
+  target: dev
+data_engineering_with_databricks:
+  outputs:
+    dev:
+      catalog: dbt_project_catalog
+      host: dbc-66e45e30-eb51.cloud.databricks.com
+      http_path: /sql/1.0/warehouses/b09b595c6662dd27
+      schema: default
+      threads: 1
+      token: dapi4beefc8f7eea412c599aa44a0ad9102adapi4beefc8f7eea412c599aa44a0ad9102dapi4beefc8f7eea412c599aa44a0ad9102a
+      type: databricks
+  target: dev
+dbtlearn:
+  outputs:
+    dev:
+      account: waavfih-ilb29627
+      database: AIRBNB
+      password: Gambrills@2025
+      role: transform
+      schema: DEV
+      threads: 1
+      type: snowflake
+      user: mbothe7
+      warehouse: COMPUTE_WH
+  target: dev
